@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contato | Visão Sob Medida</title>
+  <meta name="description" content="Entre em contato conosco. Atendimento personalizado via WhatsApp ou formulário de contato." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="logo-visao.png">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-wrap">
+      <a href="index.html" class="brand">
+        <img src="logo-visao.png" alt="Visão Sob Medida" class="logo" />
+        <span class="brand-text">Visão <strong>Sob Medida</strong></span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Abrir menu" id="btnMenu">☰</button>
+      <nav class="nav" id="nav">
+        <a href="sobre.html">Sobre</a>
+        <a href="valores.html">Valores</a>
+        <a href="solucoes.html">Soluções</a>
+        <a href="contato.html" class="btn btn-primary active">Fale Conosco</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="animated-bg-subtle">
+      <div class="floating-shapes-small">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+      </div>
+    </div>
+    <div class="container">
+      <h1>Fale Conosco</h1>
+      <p>Vamos conversar sobre seu projeto e encontrar a solução ideal</p>
+    </div>
+  </section>
+
+  <!-- Contato Principal -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- WhatsApp -->
+        <div class="card glass contact-whatsapp-main">
+          <div class="contact-icon">💬</div>
+          <h2>WhatsApp</h2>
+          <p>A forma mais rápida de entrar em contato conosco. Atendimento personalizado e direto.</p>
+          <div class="whatsapp-info">
+            <div class="phone-number">+55 (12) 98109-7315</div>
+            <div class="whatsapp-hours">
+              <strong>Horário de atendimento:</strong><br>
+              Segunda a Sexta: 8h às 18h<br>
+              Sábado: 8h às 12h
+            </div>
+          </div>
+          <a class="btn btn-primary btn-large"
+            href="https://wa.me/5512981097315?text=Olá,%20vim%20pelo%20site%20Visão%20Sob%20Medida!%20Quero%20saber%20mais%20sobre%20um%20projeto%20personalizado."
+            target="_blank" rel="noopener">
+            💬 Iniciar Conversa
+          </a>
+        </div>
+
+        <!-- Formulário -->
+        <div class="card glass contact-form-card">
+          <div class="contact-icon">📧</div>
+          <h2>Formulário de Contato</h2>
+          <p>Deixe sua mensagem e entraremos em contato em até 24 horas.</p>
+          
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Nome completo *</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="email">E-mail *</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="company">Empresa</label>
+              <input type="text" id="company" name="company">
+            </div>
+            
+            <div class="form-group">
+              <label for="phone">Telefone/WhatsApp</label>
+              <input type="tel" id="phone" name="phone">
+            </div>
+            
+            <div class="form-group">
+              <label for="subject">Assunto *</label>
+              <select id="subject" name="subject" required>
+                <option value="">Selecione um assunto</option>
+                <option value="dashboard">Dashboard Executivo</option>
+                <option value="automacao">Automação & Integração</option>
+                <option value="relatorios">Relatórios Inteligentes</option>
+                <option value="consultoria">Consultoria</option>
+                <option value="outros">Outros</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label for="message">Mensagem *</label>
+              <textarea id="message" name="message" rows="5" placeholder="Conte-nos sobre seu projeto ou necessidade..." required></textarea>
+            </div>
+            
+            <button type="submit" class="btn btn-primary btn-large">Enviar Mensagem</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Por que nos escolher -->
+  <section class="section alt">
+    <div class="container">
+      <h2>Por que escolher a Visão Sob Medida?</h2>
+      <div class="reasons-grid">
+        <div class="reason-item">
+          <div class="reason-icon">⚡</div>
+          <h3>Atendimento Ágil</h3>
+          <p>Resposta rápida e atendimento direto, sem burocracia ou formulários complexos.</p>
+        </div>
+        
+        <div class="reason-item">
+          <div class="reason-icon">🎯</div>
+          <h3>Foco no Resultado</h3>
+          <p>Nossa prioridade é entregar soluções que realmente impactem sua gestão e resultados.</p>
+        </div>
+        
+        <div class="reason-item">
+          <div class="reason-icon">🤝</div>
+          <h3>Parceria de Longo Prazo</h3>
+          <p>Não somos apenas fornecedores, somos parceiros no crescimento do seu negócio.</p>
+        </div>
+        
+        <div class="reason-item">
+          <div class="reason-icon">🔧</div>
+          <h3>Soluções Sob Medida</h3>
+          <p>Cada projeto é único. Desenvolvemos soluções que se adaptam ao seu negócio.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section">
+    <div class="container">
+      <h2>Perguntas Frequentes</h2>
+      <div class="faq-grid">
+        <div class="faq-item card glass">
+          <h3>Quanto tempo leva para desenvolver uma solução?</h3>
+          <p>Depende da complexidade, mas geralmente entregamos soluções funcionais entre 2 a 6 semanas. Projetos simples podem ser entregues em dias.</p>
+        </div>
+        
+        <div class="faq-item card glass">
+          <h3>Vocês trabalham com que tecnologias?</h3>
+          <p>Excel avançado, Google Sheets, Power BI, Python, Apps Script, APIs, e diversas ferramentas de integração e automação.</p>
+        </div>
+        
+        <div class="faq-item card glass">
+          <h3>Oferecem suporte após a entrega?</h3>
+          <p>Sim! Oferecemos suporte contínuo e atualizações conforme suas necessidades evoluem.</p>
+        </div>
+        
+        <div class="faq-item card glass">
+          <h3>Atendem empresas de todos os portes?</h3>
+          <p>Sim, atendemos desde pequenas empresas até grandes corporações. Cada solução é personalizada para o porte e necessidades específicas.</p>
+        </div>
+        
+        <div class="faq-item card glass">
+          <h3>Como funciona o processo de orçamento?</h3>
+          <p>Primeira conversa é gratuita! Analisamos sua necessidade e apresentamos uma proposta personalizada sem compromisso.</p>
+        </div>
+        
+        <div class="faq-item card glass">
+          <h3>Trabalham remotamente?</h3>
+          <p>Sim, atendemos clientes em todo o Brasil de forma remota. Quando necessário, fazemos visitas presenciais na região de São Paulo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Final -->
+  <section class="section alt">
+    <div class="container">
+      <div class="final-cta">
+        <div class="card glass cta-card">
+          <h2>Pronto para começar?</h2>
+          <p>Entre em contato agora mesmo e vamos transformar seus dados em decisões inteligentes.</p>
+          <div class="cta-buttons">
+            <a href="https://wa.me/5512981097315?text=Olá,%20vim%20pelo%20site%20Visão%20Sob%20Medida!%20Quero%20agendar%20uma%20conversa%20sobre%20meu%20projeto." class="btn btn-primary btn-large" target="_blank">💬 WhatsApp</a>
+            <a href="mailto:contato@visaosobmedida.com.br" class="btn btn-ghost btn-large">📧 E-mail</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div class="footer-left">
+        <img src="logo-visao.png" alt="Logo Visão Sob Medida" class="logo small" />
+        <span>Visão Sob Medida</span>
+      </div>
+      <div class="footer-right">
+        <span>© <span id="year"></span> Visão Sob Medida — Tecnologia que enxerga o seu negócio.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
